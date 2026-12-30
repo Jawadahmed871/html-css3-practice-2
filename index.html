@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Layout Design</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header{
+            padding: 15px;
+            text-align: center;
+            border: 2px solid black;
+        }
+
+        .navbar{
+            width: 100%;
+            border: 2px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .content-section{
+            width: 100%;
+        }
+
+        .left-content{
+            display: inline-block;
+            width: 30%;
+            height: 400px;
+            border: 2px solid black;
+            text-align: center;
+            vertical-align: top;
+        }
+
+        .right-content{
+            display: inline-block;
+            width: 69%;
+            height: 400px;
+            border: 2px solid black;
+            text-align: center;
+            vertical-align: top;
+        }
+
+        footer{
+            text-align: center;
+            padding: 15px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="full-container">
+
+        <header>Header Section</header>
+
+        <div class="navbar">Navigation Bar</div>
+
+        <div class="content-section">
+            <div class="left-content">Index</div>
+            <div class="right-content">Content Section</div>
+        </div>
+
+        <footer>Footer</footer>
+
+    </div>
+
+</body>
+</html>
